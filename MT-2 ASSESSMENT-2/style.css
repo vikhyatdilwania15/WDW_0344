@@ -1,0 +1,36 @@
+/* Page and white panel */
+        body { background-color: #e8e6e0; font-family: Arial; }
+        .card {
+            max-width: 750px;
+            margin: auto;
+            padding: 20px;
+            background-color: white;
+            border-top: 6px solid brown;
+        }
+        h1 { text-align: center; color: #6b3a2a; }
+
+        /* Grouped boxes */
+        fieldset { border: 1px solid lightgray; margin: 10px; padding: 10px; }
+        legend, label { color: #444444; font-size: 14px; }
+
+        /* Two fields side by side */
+        .row { display: flex; justify-content: space-between; }
+        .col { width: 48%; }
+
+        /* Input boxes */
+        input, select {
+            width: 92%;
+            padding: 12px;
+            margin: 6px 0;
+            border: 1px solid gray;
+        }
+        select { width: 98%; background-color: white; }
+        .ok  { border: 2px solid #5f7a5f; background-color: #eaf1e8; }
+        .bad { border: 2px solid #a34a4a; background-color: #f8ecec; }
+        .error { color: #a34a4a; font-size: 12px; margin: 0; }
+
+        /* Buttons */
+        .buttons { text-align: center; }
+        .book, .reset { padding: 12px 25px; margin: 8px; border: 0; }
+        .book { background-color: #a0522d; color: white; }
+        .reset { background-color: #d8d4cc; color: #333333; }

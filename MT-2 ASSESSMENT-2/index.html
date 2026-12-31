@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>Hotel Room Booking</h1>
+
+        <form action="" method="post">
+            <fieldset>
+                <legend><b>Guest Details</b></legend>
+
+                <div class="row">
+                    <div class="col">
+                        <label for="name"><b>Full Name</b></label><br>
+                        <input type="text" id="name" name="name" class="ok" value="Anita Verma" required>
+                    </div>
+                    <div class="col">
+                        <label for="email"><b>Email Address</b></label><br>
+                        <input type="email" id="email" name="email" class="ok" value="anita@example.com" required>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col">
+                        <label for="pin"><b>PIN Code</b></label><br>
+                        <input type="text" id="pin" name="pin" class="bad" value="1100" pattern="[0-9]{6}" required>
+                        <p class="error">PIN code must have 6 digits</p>
+                    </div>
+                    <div class="col">
+                        <label for="guests"><b>Number of Guests</b></label><br>
+                        <input type="number" id="guests" name="guests" class="bad" value="9" min="1" max="6" required>
+                        <p class="error">Choose between 1 and 6 guests</p>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend><b>Stay Details</b></legend>
+
+                <div class="row">
+                    <div class="col">
+                        <label for="checkin"><b>Check-in Date</b></label><br>
+                        <input type="date" id="checkin" name="checkin" class="ok" value="2027-03-10" required>
+                    </div>
+                    <div class="col">
+                        <label for="checkout"><b>Check-out Date</b></label><br>
+                        <input type="date" id="checkout" name="checkout" class="ok" value="2027-03-12" required>
+                    </div>
+                </div>
+
+                <label for="room"><b>Room Type</b></label><br>
+                <select id="room" name="room" required>
+                    <option value="">-- Select a room --</option>
+                    <option value="single">Single Room</option>
+                    <option value="double">Double Room</option>
+                    <option value="suite">Suite</option>
+                </select>
+            </fieldset>
+
+            <div class="buttons">
+                <input type="submit" value="Book Now" class="book" style="width: 140px;">
+                <input type="reset" value="Reset" class="reset" style="width: 110px;">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
